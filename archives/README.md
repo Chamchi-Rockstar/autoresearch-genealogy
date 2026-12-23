@@ -43,6 +43,12 @@ Country and region-specific guides for accessing genealogical records. Each guid
 | [canada.md](canada.md) | Canada | LAC, provincial archives, PRDH (Quebec) |
 | [mexico-latin-america.md](mexico-latin-america.md) | Mexico, Latin America | FamilySearch, Archivo General de la Nación |
 
+### Asia
+
+| Guide | Countries/Regions | Key Databases |
+|---|---|---|
+| [korea.md](korea.md) | Korea | Household registers (jejeok), FamilySearch genealogies, National Library of Korea |
+
 ### Oceania
 
 | Guide | Countries/Regions | Key Databases |

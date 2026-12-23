@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-23
+
+### Added
+- Archive guide `archives/korea.md` covering household registers, clan genealogies (jokbo), and strategies for joining the two.
+
 ## 2026-06-18
 
 Image-only archive support.
